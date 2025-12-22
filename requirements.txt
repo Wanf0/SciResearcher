@@ -1,0 +1,20 @@
+# Core dependencies
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+
+# PDF processing
+magic-pdf>=0.7.0
+
+# Vector store
+chromadb>=0.5.0
+
+# Utilities
+python-dotenv>=1.0.0
+pyyaml>=6.0
+pydantic>=2.0.0
+
+# Web framework
+fastapi>=0.115.0
+uvicorn>=0.32.0
+gradio>=4.0.0

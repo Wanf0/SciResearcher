@@ -1,0 +1,29 @@
+{
+  "env": {
+    "OPENAI_API_KEY": {
+      "description": "DashScope API密钥（必填）",
+      "required": true,
+      "value": ""
+    },
+    "OPENAI_BASE_URL": {
+      "description": "API基础URL",
+      "required": false,
+      "value": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    },
+    "QWEN_VL_MODEL": {
+      "description": "视觉模型名称",
+      "required": false,
+      "value": "qwen-vl-max"
+    },
+    "QWEN_EMBED_MODEL": {
+      "description": "嵌入模型名称",
+      "required": false,
+      "value": "text-embedding-v2"
+    },
+    "QWEN_CODER_MODEL": {
+      "description": "对话模型名称",
+      "required": false,
+      "value": "qwen-plus"
+    }
+  }
+}
